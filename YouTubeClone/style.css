@@ -1,0 +1,193 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial;
+}
+
+body {
+  background: #f9f9f9;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 56px;
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+  padding: 0 20px;
+}
+
+.left, .right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.center {
+  display: flex;
+  flex: 1;
+  max-width: 500px;
+}
+
+.center input {
+  flex: 1;
+  height: 36px;
+  border: 1px solid #ccc;
+  padding: 0 10px;
+}
+
+.center button {
+  height: 36px;
+  width: 60px;
+  border: 1px solid #ccc;
+  background: #f8f8f8;
+}
+
+/* ICONES */
+.icon {
+  width: 24px;
+  cursor: pointer;
+}
+
+.logo {
+  width: 100px;
+}
+
+.avatar {
+  width: 32px;
+  border-radius: 50%;
+}
+
+/* LAYOUT */
+.container {
+  display: flex;
+  max-width: 1300px;
+  margin: auto;
+  padding: 20px;
+  gap: 20px;
+}
+
+/* MAIN */
+.main {
+  flex: 2;
+}
+
+.video-player {
+  width: 100%;
+  aspect-ratio: 16/9;
+  
+}
+
+.video-player {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+}
+
+.video-player iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.title {
+  font-size: 18px;
+  margin-top: 15px;
+}
+
+/* INFO */
+.video-info {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+.channel {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.channel img {
+  width: 40px;
+  border-radius: 50%;
+}
+
+.channel p {
+  font-size: 14px;
+  color: #606060;
+}
+
+.subscribe {
+  background: #cc0000;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+/* ACTIONS */
+.actions {
+  display: flex;
+  gap: 15px;
+}
+
+.actions button {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  background: none;
+  border: none;
+  color: #606060;
+  cursor: pointer;
+}
+
+.actions img {
+  width: 18px;
+}
+
+/* DESCRIPTION */
+.description {
+  margin-top: 10px;
+}
+
+.description p {
+  font-size: 14px;
+  color: #606060;
+}
+
+/* SIDEBAR */
+.sidebar {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.card {
+  display: flex;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.card img {
+  width: 168px;
+  height: 94px;
+  object-fit: cover;
+}
+
+.card:hover {
+  background: #f1f1f1;
+}
+
+/* RESPONSIVO */
+@media (max-width: 900px) {
+  .container {
+    flex-direction: column;
+  }
+}
